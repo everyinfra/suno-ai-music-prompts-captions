@@ -1,0 +1,94 @@
+{
+  "repo": "suno-ai-music-prompts-captions",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "SunoCaps_dataset.parquet",
+      "rows": 256,
+      "bytes": 18853,
+      "columns": [
+        {
+          "column": "ytid_V",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Comments",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Emotion",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Extra_emotion",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "aspect_version",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "caption_version",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "shorth_aspect",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "short_caption",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Instrumental",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "aspect_list",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "caption",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column11",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column12",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column13",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column14",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column15",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column16",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column17",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column18",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column19",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 256
+    }
+  ]
+}
